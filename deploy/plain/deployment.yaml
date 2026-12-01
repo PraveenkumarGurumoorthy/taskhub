@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: ghcr.io/praveenkumargurumoorthy/taskhub-api:3994e77ebd07de3318528c83c02ca2a0ebfda024
+          image: ghcr.io/praveenkumargurumoorthy/taskhub-api:17f77ae693f12fe842b593c9fc6fcd6794eb18be
           ports:
             - containerPort: 5000
           readinessProbe:

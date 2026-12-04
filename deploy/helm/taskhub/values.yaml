@@ -1,0 +1,17 @@
+replicaCount: 2
+
+image:
+  repository: ghcr.io/praveenkumargurumoorthy/taskhub-api
+  tag: 17f77ae693f12fe842b593c9fc6fcd6794eb18be
+
+service:
+  port: 80
+  targetPort: 5000
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    cpu: 200m
+    memory: 128Mi

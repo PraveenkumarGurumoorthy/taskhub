@@ -1,0 +1,6 @@
+apiVersion: v2
+name: taskhub
+description: TaskHub API (Flask) deployed with Helm
+type: application
+version: 0.1.0
+appVersion: "1.0.0"

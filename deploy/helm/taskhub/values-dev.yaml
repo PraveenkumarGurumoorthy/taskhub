@@ -1,5 +1,8 @@
 replicaCount: 1
 
+image:
+  tag: 17f77ae693f12fe842b593c9fc6fcd6794eb18be
+
 resources:
   requests:
     cpu: 25m
